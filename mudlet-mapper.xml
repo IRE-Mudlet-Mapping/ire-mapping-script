@@ -10854,6 +10854,7 @@ end</script>
 					<eventHandlerList>
 						<string>mmp areas changed</string>
 						<string>mmapper map reloaded</string>
+						<string>mmapper updated map</string>
 					</eventHandlerList>
 				</Script>
 				<Script isActive="yes" isFolder="no">
@@ -13590,6 +13591,7 @@ function mmp.mapdata_changed()
 end
 					</script>
 					<eventHandlerList>
+						<string>sysMapLoaded</string>
 						<string>sysMapLoad</string>
 						<string>sys2DMapLoad</string>
 						<string>sys3DMapLoad</string>
